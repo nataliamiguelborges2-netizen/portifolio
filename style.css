@@ -1,0 +1,52 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+
+body{
+    background:url(./assets/bg-mobile.jpg) no-repeat top center/cover ;
+}
+
+#container{
+    width: 360px;
+    margin: 56px auto 0px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;                
+    justify-content: center;      
+    align-items: center;       
+    min-height: 100vh;    
+    color:white;
+    background: rgb(194, 98, 178);
+    border-radius: 25px;
+    height: 40px;
+    
+}
+
+#profile{
+    text-align: center;
+    padding: 24px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#profile img{
+    width: 112px;
+    display: inline;
+}
+
+/* links */
+
+ul {
+    list-style: none;
+    flex-direction: column;
+    display: flex;
+    gap: 16px;
+}
+
+a {
+    color: white;
+}
+
